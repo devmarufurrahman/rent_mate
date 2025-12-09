@@ -1,5 +1,5 @@
 class ImagePath {
-  static const String logo = 'assets/images/logo_text.png';
+  static const String logo = 'assets/images/logo.svg';
 
   static const String appName = 'assets/images/app_name.png';
   static const String appNameLight = 'assets/images/app_name_light.png';
